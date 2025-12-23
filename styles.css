@@ -1,0 +1,43 @@
+body {
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: #f5f5f5; /* neutral page background */
+}
+
+.avatar {
+    width: 150px;
+    border-radius: 8px;
+}
+
+/* Business Card */
+.card {
+    width: 400px;
+    margin: 40px auto; /* shorthand margin */
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+
+    /* Karnataka flag colors */
+    background: linear-gradient(
+        to bottom,
+        #FFD500 50%,   /* Yellow */
+        #E60026 50%    /* Red */
+    );
+
+    color: #000; /* better contrast */
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+/* Optional text contrast tuning */
+.card h3,
+.card h4,
+.card p {
+    margin: 6px 0;
+}
+
+/* Optional helper border */
+.border-blue {
+    border: 1px dotted blue;
+}
